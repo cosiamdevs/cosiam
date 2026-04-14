@@ -48,9 +48,23 @@ export function ElevenLabsAgent() {
 
   const handleSendText = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!textInput.trim()) return;
-    console.log('Sending text:', textInput);
+    const message = textInput.trim();
+    if (!message) return;
+    
     setTextInput('');
+    
+    try {
+      // If not connected, start the session first
+      if (conversation.status !== 'connected') {
+        await startConversation();
+        // The startSession should wait for connection, but we can verify status
+      }
+      
+      // Send the text message
+      await conversation.sendUserMessage(message);
+    } catch (error) {
+      console.error('Failed to send text message:', error);
+    }
   };
 
   const toggleView = () => {
