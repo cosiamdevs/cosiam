@@ -203,7 +203,7 @@ export function ElevenLabsAgent() {
                 value={textInput}
                 onChange={(e) => setTextInput(e.target.value)}
                 placeholder="Escribe tu pregunta..."
-                className="w-full bg-slate-50 border border-slate-200 rounded-xl py-3 px-4 pr-10 text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary/30 transition-all placeholder:text-slate-400"
+                className="w-full bg-white border border-slate-200 rounded-xl py-3 px-4 pr-10 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary/30 transition-all placeholder:text-slate-400"
               />
               <button
                 type="submit"

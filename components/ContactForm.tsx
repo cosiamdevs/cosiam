@@ -31,7 +31,7 @@ export function ContactForm() {
         <input 
           name="name"
           required
-          className="w-full bg-white/10 border-white/20 rounded-xl px-4 py-3 text-white focus:ring-primary focus:border-primary placeholder-slate-500" 
+          className="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:ring-2 focus:ring-primary/20 focus:border-primary placeholder-slate-400 transition-all" 
           placeholder="Nombre completo" 
           type="text" 
         />
@@ -42,7 +42,7 @@ export function ContactForm() {
           name="email"
           type="email" 
           required
-          className="w-full bg-white/10 border-white/20 rounded-xl px-4 py-3 text-white focus:ring-primary focus:border-primary placeholder-slate-500" 
+          className="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:ring-2 focus:ring-primary/20 focus:border-primary placeholder-slate-400 transition-all" 
           placeholder="Correo corporativo" 
         />
       </div>
@@ -51,7 +51,7 @@ export function ContactForm() {
         <textarea 
           name="message"
           required
-          className="w-full bg-white/10 border-white/20 rounded-xl px-4 py-3 text-white focus:ring-primary focus:border-primary placeholder-slate-500" 
+          className="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:ring-2 focus:ring-primary/20 focus:border-primary placeholder-slate-400 transition-all" 
           placeholder="¿Cómo podemos apoyarle?" 
           rows={4}
         ></textarea>
